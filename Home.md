@@ -3,5 +3,7 @@ The IR Piano Arm is the second edition of the Piano Arm I created in my ECE 387 
 
 ![IR Piano Arm](http://i.imgur.com/Uhby2CI.jpg)
 
+###Video Presentation
+
 [![Presentation Video](http://img.youtube.com/vi/kGHOrxp1Vts/0.jpg)](http://www.youtube.com/watch?v=kGHOrxp1Vts "IR Piano Arm")
 
