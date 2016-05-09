@@ -10,6 +10,7 @@ The changes made in this addition to the Piano Arm are adding IR features to the
 
 ###Components
 The components for this circuit are fairly straight forward. The first component is an IR Receiver. For this project, I used the TSOP38238, though any IR Receiver can be used as long as it is used correctly.
+
 ![TSOP38238](http://i.imgur.com/AMiVvsB.jpg)
 
 The most important part to using an IR Receiver is making sure that the pins are used correctly. The IR Receiver has three inputs, Vcc, GND, and the IR signal. It is important to make sure that Vcc and GND are placed in the correct places. **Note: To ensure that the IR Receiver does not get damaged, make sure to check the datasheet.** The output for the IR Receiver is a digital signal sent to the arduino. This signal can then be translated to the IR Piano Arm.
